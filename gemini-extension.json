@@ -1,0 +1,11 @@
+{
+  "name": "justmarkdown",
+  "version": "1.0.0",
+  "description": "Convert PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages to clean Markdown.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "justmarkdown": {
+      "httpUrl": "https://justmarkdown.com/api/mcp"
+    }
+  }
+}
